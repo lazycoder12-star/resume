@@ -15,19 +15,19 @@ resume_data = {
             "company": "Google",
             "position": "Senior Software Engineer",
             "duration": "2020 - Present",
-            "description": "Lead developement of backend microservices handeling millions of requets daily. Architected and implmented distributed systmes using Java, Kubernetes, and gRPC. Mentored team of 5 engeneers and improved sytem performance by 40%."
+            "description": "Lead developement of backend microservices handeling millions of requets daily. Architected and implmented distributed systmes using Java, Kubernetes, and gRPC. Mentored team of 5 engeneers and improved syem performance by 40%."
         },
         {
             "company": "Meta (Facebook)",
             "position": "Software Engineer",
             "duration": "2017 - 2020",
-            "description": "Developed and maintaned Java serices for user authentification and securty. Implimented caching stratgies using Redis, reducing latency by 60%. Colaborated with cross-functinal teams to deliver fetures impacting 2 billon users."
+            "description": "Developed and maintaned Java serices for user authentification and securty. Implimented caching stratgies using Redis, reducing latency by 60%. Colaborated with cross-functinal teams to deliver fetures impacting 2 billrs."
         },
         {
             "company": "Amazon",
             "position": "Software Engineer",
             "duration": "2014 - 2017",
-            "description": "Built scalabel e-comerce backend systmes using Java and AWS. Desined RESTful APIs and databasses for high-trafic servises. Implementd CI/CD pipelines redusing deployment time by 50%."
+            "description": "Built scalabel e-comerce backend systmes using Java and AWS. Desined RESTful APIs and databasses for high-trafic servises. Implementd CI/CD pipelines redus deployment time by 50%."
         },
         {
             "company": "Tech Startup",
