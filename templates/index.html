@@ -1,19 +1,73 @@
+<!doctype html>
+<html lang="en">
 <head>
-    <title>{{ title }}</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
-
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}" />
+</head>
 <body>
-    <div class="App">
-        <header class="App-header">
-            <img src="{{ url_for('static', filename='Octocat.png') }}" class="App-logo" alt="logo" />
-            <p>
-                GitHub Codespaces <span class="heart">♥️</span> Flask
-            </p>
-            <p class="small">
-                Edit <code>templates/index.html</code> and refresh to see your changes!
-            </p>
-        </header>
-    </div>
-</body>
+  <div class="resume-container">
+    <header class="resume-header">
+      <div>
+        <p class="eyebrow">Senior Software Engineer</p>
+        <h1>John Doe</h1>
+        <p class="resume-tagline">Building customer-centric software and resilient cloud platforms.</p>
+      </div>
+      <div class="resume-contact">
+        <span>john.doe@example.com</span>
+        <span>•</span>
+        <span>San Francisco, CA</span>
+        <span>•</span>
+        <span>+1 (555) 123-4567</span>
+      </div>
+    </header>
 
+    <section>
+      <h2>Summary</h2>
+      <p>Innovative engineer with 10+ years of experience delivering enterprise SaaS, developer tooling, and cloud-native infrastructure across distributed teams. Passionate about scalable architecture, automated delivery, and leading product-focused engineering efforts.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <article>
+        <h3>Lead Platform Engineer</h3>
+        <p class="role-meta">TechWave Systems · 2022–Present</p>
+        <ul>
+          <li>Designed and launched a multi-tenant observability platform used by 120+ internal engineering teams.</li>
+          <li>Reduced deployment time by 65% through CI/CD pipeline automation and standardized infrastructure templates.</li>
+          <li>Led cross-functional incident response and improved platform availability to 99.97%.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Senior Software Engineer</h3>
+        <p class="role-meta">CloudForge Labs · 2018–2022</p>
+        <ul>
+          <li>Built a real-time analytics service that processed 4M events per day with sub-second latency.</li>
+          <li>Implemented feature-flagging and rollout tooling that enabled safe launches for 15+ product teams.</li>
+          <li>Mentored engineers across backend, frontend, and infrastructure domains.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>
+          <h4>Engineering</h4>
+          <p>Python · Flask · Django · JavaScript · React · TypeScript</p>
+        </div>
+        <div>
+          <h4>Infrastructure</h4>
+          <p>AWS · Kubernetes · Docker · Terraform · CI/CD · Observability</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>B.S. Computer Science, University of California • 2014</p>
+    </section>
+  </div>
+</body>
 </html>
